@@ -1,0 +1,7 @@
+torch
+open_clip_torch
+Pillow
+chromadb
+pdfplumber
+python-docx
+PyQt5

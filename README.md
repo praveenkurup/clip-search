@@ -71,7 +71,7 @@ A desktop application that lets you **semantically search your local images and 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/clip-search.git
+git clone https://github.com/praveenkurup/clip-search
 cd clip-search
 ```
 
@@ -184,4 +184,4 @@ clip-search/
 
 ## 📄 License
 
-MIT License — feel free to use, modify, and distribute.
+MIT License — see the [LICENSE](LICENSE) file for details.
