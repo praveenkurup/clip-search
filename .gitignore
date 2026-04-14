@@ -1,0 +1,6 @@
+/.env
+/chroma_db/*
+/dataset
+dataset_creation.py
+test.py
+/__pycache__
